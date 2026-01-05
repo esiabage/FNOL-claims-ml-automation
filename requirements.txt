@@ -1,0 +1,17 @@
+streamlit
+scikit-learn
+pandas
+numpy   
+seaborn
+matplotlib
+joblib
+mlflow
+fastapi
+uvicorn
+requests
+streamlit-autorefresh
+openai
+python-dotenv
+sqlalchemy
+plotly
+huggingface-hub
